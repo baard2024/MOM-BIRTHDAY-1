@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "تولدت مبارک شبنم",
+  "short_name": "تولد مامان",
+  "description": "یک دنیا عشق برای تو — جشن تولد شبنم عزیز",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#FCF9F5",
+  "background_color": "#FCF9F5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./src/assets/images/birthday_app_icon_1798457818013.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
