@@ -371,7 +371,7 @@ export default function App() {
               </p>
 
               <p className="mt-5 font-display-fa text-xl font-medium text-[#962f49] sm:text-2xl">
-                از طرف باراد
+                از طرف <span dir="ltr">b&amp;b</span>
               </p>
 
               <div className="mt-7 flex items-center justify-center">
@@ -423,7 +423,9 @@ export default function App() {
                     ❤️
                   </span>
                 </p>
-                <p className="pt-3 font-bold text-[#962f49]">از طرف باراد</p>
+                <p className="pt-3 font-bold text-[#962f49]">
+                  از طرف <span dir="ltr">b&amp;b</span>
+                </p>
               </div>
             </article>
           </section>
@@ -438,7 +440,9 @@ export default function App() {
             ❤️
           </span>
           <br />
-          <span className="font-bold text-[#962f49]">از طرف باراد</span>
+          <span className="font-bold text-[#962f49]">
+            از طرف <span dir="ltr">b&amp;b</span>
+          </span>
         </p>
       </footer>
     </div>

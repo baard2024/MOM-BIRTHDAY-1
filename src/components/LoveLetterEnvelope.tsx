@@ -107,7 +107,7 @@ export function LoveLetterEnvelope() {
           <span aria-hidden="true" className="ml-2 inline-block align-middle text-[0.78em]">
             💌
           </span>
-          یک نامه از طرف باراد
+          یک نامه از طرف <span dir="ltr">b&amp;b</span>
         </h2>
 
         <p className="mx-auto mt-3 max-w-md text-sm text-[#7a5861]">
@@ -220,7 +220,7 @@ export function LoveLetterEnvelope() {
               {/* Handwritten Signature */}
               <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[#e7cfd5]/75 pt-6">
                 <p className="font-display-fa text-2xl font-bold text-[#962f49] sm:text-[1.75rem]">
-                  از طرف باراد
+                  از طرف <span dir="ltr">b&amp;b</span>
                 </p>
 
                 <button
